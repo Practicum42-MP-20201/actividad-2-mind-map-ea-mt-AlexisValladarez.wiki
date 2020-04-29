@@ -1,0 +1,3 @@
+MAPA MENTAL
+![](https://github.com/Practicum42-MP-20201/actividad-2-mind-map-ea-mt-AlexisValladarez/blob/master/Mapa%20mental.PNG)
+En la presente imagen se visualiza un mapa mental sobre el trabajo de titulación. Se detalle ciertos tópicos como: Cáncer de mama, diagnósticos y tratamiento de cáncer de mama, técnicas de imagenología, Sistema BI-RADS, algoritmos de Inteligencia Artificial y metodología.
